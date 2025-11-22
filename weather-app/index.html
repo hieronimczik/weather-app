@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Pogoda</title>
+</head>
+<body>
+    <div class="container">
+        <div class="box1">
+            <h1>Sprawdź pogodę w swoim mieście</h1>
+
+            <input class="input" type="text" id="city" placeholder="Wpisz miasto"> 
+           <button id="sprawdz">Sprawdz</button>
+        </div>
+
+        <div class="box2">
+            <div id="wyniki">
+                <h3 class="hidden  wybor_miasta">Wybierz miasto do wyswietlenia</h3>
+                <table class="hidden">
+                    <thead>
+                        <th>Nazwa</th> <th>Powiat</th> <th>Województwo</th> 
+                    </thead>
+                    <tbody>
+
+                    </tbody>
+                </table>
+                <div class="okienko_temp  hidden">
+                    <h4 class="title"></h4>
+                    <p class="temp"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>

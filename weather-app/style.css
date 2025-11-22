@@ -1,0 +1,160 @@
+body { 
+    background: #4b6cb7;  /* fallback for old browsers */
+    background: -webkit-linear-gradient(to right, #182848, #4b6cb7);  /* Chrome 10-25, Safari 5.1-6 */
+    background: linear-gradient(to right, #182848, #4b6cb7); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+}
+
+.container {
+    display: flex;
+    flex-direction: column;     /* jeden pod drugim */
+    align-items: center;        /* wycentrowanie poziome */
+    /*justify-content: center;    /* opcjonalnie: centrowanie pionowe */
+    min-height: 100vh;          /* żeby to faktycznie działało w pionie */
+    gap: 100px;
+}
+
+h1 {
+    background: #F6F8F9;
+    background: radial-gradient(circle farthest-corner at center center, #F6F8F9 0%, #E5EBEE 30%, #D7DEE3 60%, #F5F7F9 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 50px;
+    text-shadow: 0 0 10px #FFFFFF, 2px 2px 2px rgba(192,204,206,0);
+}
+
+table {
+  border-radius: 10px;
+  border-spacing: 0;
+  border-collapse: separate;
+  border: 1px solid gray;
+  width: 700px;
+  height: auto;
+  text-align: center;
+  overflow: hidden;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.okienko_temp {
+  background-color: #4b6cb7;
+  border: 2px gray solid;
+  border-radius: 10px;
+  width: 350px;
+  height: 150px;
+  text-align: center;
+}
+
+.title {
+  font-size: 19px;
+  color: white;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.temp {
+  color: white;
+  margin: 0;
+  font-size: 40px;
+}
+
+thead th:first-child {
+  border-top-left-radius: 10px;
+}
+
+thead th:last-child {
+  border-top-right-radius: 10px;
+}
+
+tbody tr:last-child td:first-child {
+  border-bottom-left-radius: 10px;
+}
+
+tbody tr:last-child td:last-child {
+  border-bottom-right-radius: 10px;
+}
+
+.hidden {
+  display: none;
+}
+
+.wybor_miasta {
+  color: white;
+  text-align: center;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+th {
+  color: white;
+  font-size: 25px;
+  background-color: #182848;
+}
+
+tr {
+  background-color: #4b6cb7;
+  border-bottom: 1px solid gray;
+}
+
+td {
+  font-size: 20px;
+  color: rgb(208, 206, 206);
+}
+
+tr:hover {
+  background-color: #467dd6;
+  cursor: pointer;
+}
+
+.box1 {
+    padding-top: 75px;
+    align-items: center;
+}
+
+button {
+  position: relative;
+  display: inline-block;
+  margin: 15px;
+  padding: 15px 30px;
+  text-align: center;
+  font-size: 18px;
+  letter-spacing: 1px;
+  text-decoration: none;
+  color: #467dd6;
+  background: transparent;
+  cursor: pointer;
+  transition: ease-out 0.5s;
+  border: 2px solid #467dd6;
+  border-radius: 10px;
+  box-shadow: inset 0 0 0 0 #467dd6;
+}
+
+button:hover {
+  color: white;
+  box-shadow: inset 0 -100px 0 0 #467dd6;
+}
+
+button:active {
+  transform: scale(0.9);
+}
+
+
+.input {
+    color: #467dd6;
+font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  border: 2px solid transparent;
+  width: 200px;
+  height: 40px;
+  padding-left: 0.8em;
+  outline: none;
+  overflow: hidden;
+  background-color: #F3F3F3;
+  border-radius: 10px;
+  transition: all 0.5s;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.input:hover,
+.input:focus {
+  border: 2px solid #467dd6;
+  box-shadow: 0px 0px 0px 7px rgb(74, 157, 236, 20%);
+  background-color: white;
+}
